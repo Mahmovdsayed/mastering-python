@@ -29,3 +29,27 @@ print("Mahmoud")
 # Created by: Mahmoud
 # Created on: 31-12-2026
 # Purpose: how comments work in Python.
+
+# Multiline string (Docstring)
+"""
+    This is a multiline string.
+    It allows you to write text across multiple lines.
+"""
+
+# Example 1: File documentation
+
+"""
+    File: main.py
+    Created by: Mahmoud
+    Created on: 31-12-2026
+    Purpose: Explain how Python comments and docstrings work.
+"""
+
+# Example 2: Function documentation
+
+def say_hello():
+    """
+    This function prints a greeting.
+    It takes no arguments and returns nothing.
+    """
+    print("Hello World")    
