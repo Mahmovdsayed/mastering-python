@@ -4,7 +4,7 @@ My Python learning journey, following the [Mastering Python](https://www.youtube
  
 ## Progress
  
-- [ ] [Basics, syntax, comments and variables](01-basics/README.md)
+- [x] [Basics, syntax, comments and variables](01-basics/README.md)
 - [ ] [Strings and string methods](02-strings/README.md)
 - [ ] [Numbers and operators](03-numbers-operators/README.md)
 - [ ] [Lists, tuples, sets and dictionaries](04-data-structures/README.md)
